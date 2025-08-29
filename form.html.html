@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+    fieldset {
+        margin-bottom: 20px;
+        padding: 15px;
+    }
+    legend {
+        font-weight: bold;
+    }
+    label {
+        display: block;
+        margin-top: 10px;
+    }
+    input, select, textarea {
+        margin-top: 5px;
+        padding: 5px;
+        width: 250px;
+        max-width: 100%;
+    }
+    input[type="radio"], input[type="checkbox"] {
+        width: auto;
+    }
+    input[type="range"] {
+        width: 150px;
+    }
+    .buttons {
+        margin-top: 15px;
+    }
+</style>
+</head>
+<body>
+
+<h1>Contact Form</h1>
+
+<form>
+    <!-- Personal Information -->
+    <fieldset>
+        <legend>Personal Information</legend>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com">
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" placeholder="123-456-7890">
+
+        <label for="website">Website:</label>
+        <input type="url" id="website" name="website" placeholder="https://yourwebsite.com">
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="1">
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+    </fieldset>
+
+    <!-- Preferences -->
+    <fieldset>
+        <legend>Preferences</legend>
+        <p>Contact preference:</p>
+        <input type="radio" id="emailPref" name="contact" value="email">
+        <label for="emailPref">Email</label>
+        <input type="radio" id="phonePref" name="contact" value="phone">
+        <label for="phonePref">Phone</label>
+
+        <p>Interests:</p>
+        <input type="checkbox" id="web" name="interest" value="web">
+        <label for="web">Web Development</label>
+        <input type="checkbox" id="design" name="interest" value="design">
+        <label for="design">Design</label>
+        <input type="checkbox" id="marketing" name="interest" value="marketing">
+        <label for="marketing">Marketing</label>
+
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="">Select a country</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+        </select>
+
+        <label for="city">City:</label>
+        <input type="text" id="city" name="city">
+
+        <label for="satisfaction">Satisfaction level:</label>
+        <input type="range" id="satisfaction" name="satisfaction" min="0" max="10" value="5">
+        <span>5</span>
+
+        <label for="color">Favorite color:</label>
+        <input type="color" id="color" name="color">
+    </fieldset>
+
+    <!-- Additional Information -->
+    <fieldset>
+        <legend>Additional Information</legend>
+        <label for="file">Upload file:</label>
+        <input type="file" id="file" name="file">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" cols="30" placeholder="Your message..."></textarea>
+    </fieldset>
+
+    <div class="buttons">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </div>
+</form>
+
+</body>
+</html>
